@@ -1,0 +1,87 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function userRole() {
+      return request.auth.token.role;
+    }
+
+    function userHospitalId() {
+      return request.auth.token.hospitalId;
+    }
+
+    function isDistrictAdmin() {
+      return isSignedIn() && userRole() == 'district_admin';
+    }
+
+    function isProcurement() {
+      return isSignedIn() && (userRole() == 'procurement_officer' || userRole() == 'district_admin');
+    }
+
+    function canReadHospital(hospitalId) {
+      return isSignedIn() && (isProcurement() || userHospitalId() == hospitalId || userHospitalId() == 'ALL');
+    }
+
+    function canWriteHospital(hospitalId) {
+      return isSignedIn() && (isDistrictAdmin() || (userHospitalId() == hospitalId && (userRole() == 'hospital_admin' || userRole() == 'pharmacist')));
+    }
+
+    match /hospitals/{hospitalId} {
+      allow read: if canReadHospital(hospitalId);
+      allow write: if isDistrictAdmin();
+    }
+
+    match /medicines/{medicineId} {
+      allow read: if isSignedIn();
+      allow write: if isDistrictAdmin() || isProcurement();
+    }
+
+    match /inventory/{docId} {
+      allow read: if canReadHospital(resource.data.hospitalId);
+      allow write: if canWriteHospital(request.resource.data.hospitalId);
+    }
+
+    match /batches/{batchId} {
+      allow read: if canReadHospital(resource.data.hospitalId);
+      allow write: if canWriteHospital(request.resource.data.hospitalId);
+    }
+
+    match /dailyConsumption/{recordId} {
+      allow read: if canReadHospital(resource.data.hospitalId);
+      allow create: if canWriteHospital(request.resource.data.hospitalId);
+      allow update, delete: if isDistrictAdmin();
+    }
+
+    match /suppliers/{supplierId} {
+      allow read: if isSignedIn();
+      allow write: if isProcurement();
+    }
+
+    match /purchaseRequests/{requestId} {
+      allow read: if canReadHospital(resource.data.hospitalId);
+      allow create: if isSignedIn();
+      allow update: if isProcurement() || isDistrictAdmin();
+      allow delete: if isDistrictAdmin();
+    }
+
+    match /transfers/{transferId} {
+      allow read: if isSignedIn() && (isProcurement() || resource.data.sourceHospitalId == userHospitalId() || resource.data.targetHospitalId == userHospitalId());
+      allow create: if isSignedIn();
+      allow update: if isDistrictAdmin();
+      allow delete: if isDistrictAdmin();
+    }
+
+    match /auditLogs/{logId} {
+      allow read: if isDistrictAdmin();
+      allow create: if isSignedIn();
+      allow update, delete: if false;
+    }
+
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

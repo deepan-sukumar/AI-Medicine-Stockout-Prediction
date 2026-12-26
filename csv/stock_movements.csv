@@ -1,0 +1,65 @@
+movementId,hospitalId,medicineId,medicineName,type,quantity,date,reference,recordedBy,notes
+MOV-00001,HOSP-001,MED-001,Paracetamol 500mg Tablet,CONSUMPTION,-96,2026-12-25,DAILY-001-2026-12-25,Suresh Kumar R,Daily aggregate ward & OPD consumption
+MOV-00002,HOSP-001,MED-002,Amoxicillin 500mg Capsule,CONSUMPTION,-59,2026-12-25,DAILY-001-2026-12-25,Suresh Kumar R,Daily aggregate ward & OPD consumption
+MOV-00003,HOSP-001,MED-003,Normal Saline 0.9% 500mL,CONSUMPTION,-44,2026-12-25,DAILY-001-2026-12-25,Suresh Kumar R,Daily aggregate ward & OPD consumption
+MOV-00004,HOSP-001,MED-004,Insulin Regular 40IU/mL Vial,CONSUMPTION,-16,2026-12-25,DAILY-001-2026-12-25,Suresh Kumar R,Daily aggregate ward & OPD consumption
+MOV-00005,HOSP-001,MED-005,ORS Packets 20.5g,CONSUMPTION,-75,2026-12-25,DAILY-001-2026-12-25,Suresh Kumar R,Daily aggregate ward & OPD consumption
+MOV-00006,HOSP-001,MED-006,Azithromycin 500mg Tablet,CONSUMPTION,-33,2026-12-25,DAILY-001-2026-12-25,Suresh Kumar R,Daily aggregate ward & OPD consumption
+MOV-00007,HOSP-001,MED-007,Metformin 500mg Tablet,CONSUMPTION,-95,2026-12-25,DAILY-001-2026-12-25,Suresh Kumar R,Daily aggregate ward & OPD consumption
+MOV-00008,HOSP-001,MED-008,Amlodipine 5mg Tablet,CONSUMPTION,-72,2026-12-25,DAILY-001-2026-12-25,Suresh Kumar R,Daily aggregate ward & OPD consumption
+MOV-00009,HOSP-001,MED-009,Salbutamol Inhaler 100mcg,CONSUMPTION,-13,2026-12-25,DAILY-001-2026-12-25,Suresh Kumar R,Daily aggregate ward & OPD consumption
+MOV-00010,HOSP-001,MED-010,Oxytocin 10IU Injection,CONSUMPTION,-19,2026-12-25,DAILY-001-2026-12-25,Suresh Kumar R,Daily aggregate ward & OPD consumption
+MOV-00011,HOSP-001,MED-011,Artemether-Lumefantrine 20/120mg,CONSUMPTION,-21,2026-12-25,DAILY-001-2026-12-25,Suresh Kumar R,Daily aggregate ward & OPD consumption
+MOV-00012,HOSP-001,MED-012,Ceftriaxone 1g Injection,CONSUMPTION,-28,2026-12-25,DAILY-001-2026-12-25,Suresh Kumar R,Daily aggregate ward & OPD consumption
+MOV-00013,HOSP-001,MED-013,Omeprazole 20mg Capsule,CONSUMPTION,-57,2026-12-25,DAILY-001-2026-12-25,Suresh Kumar R,Daily aggregate ward & OPD consumption
+MOV-00014,HOSP-001,MED-014,Cetirizine 10mg Tablet,CONSUMPTION,-59,2026-12-25,DAILY-001-2026-12-25,Suresh Kumar R,Daily aggregate ward & OPD consumption
+MOV-00015,HOSP-001,MED-015,Iron & Folic Acid Tablet,CONSUMPTION,-83,2026-12-25,DAILY-001-2026-12-25,Suresh Kumar R,Daily aggregate ward & OPD consumption
+MOV-00016,HOSP-001,MED-016,Ringer Lactate 500mL,CONSUMPTION,-32,2026-12-25,DAILY-001-2026-12-25,Suresh Kumar R,Daily aggregate ward & OPD consumption
+MOV-00017,HOSP-002,MED-001,Paracetamol 500mg Tablet,CONSUMPTION,-61,2026-12-25,DAILY-002-2026-12-25,Store Pharmacist,Daily aggregate ward & OPD consumption
+MOV-00018,HOSP-002,MED-002,Amoxicillin 500mg Capsule,CONSUMPTION,-39,2026-12-25,DAILY-002-2026-12-25,Store Pharmacist,Daily aggregate ward & OPD consumption
+MOV-00019,HOSP-002,MED-003,Normal Saline 0.9% 500mL,CONSUMPTION,-28,2026-12-25,DAILY-002-2026-12-25,Store Pharmacist,Daily aggregate ward & OPD consumption
+MOV-00020,HOSP-002,MED-004,Insulin Regular 40IU/mL Vial,CONSUMPTION,-10,2026-12-25,DAILY-002-2026-12-25,Store Pharmacist,Daily aggregate ward & OPD consumption
+MOV-00021,HOSP-002,MED-005,ORS Packets 20.5g,CONSUMPTION,-48,2026-12-25,DAILY-002-2026-12-25,Store Pharmacist,Daily aggregate ward & OPD consumption
+MOV-00022,HOSP-002,MED-006,Azithromycin 500mg Tablet,CONSUMPTION,-22,2026-12-25,DAILY-002-2026-12-25,Store Pharmacist,Daily aggregate ward & OPD consumption
+MOV-00023,HOSP-002,MED-007,Metformin 500mg Tablet,CONSUMPTION,-61,2026-12-25,DAILY-002-2026-12-25,Store Pharmacist,Daily aggregate ward & OPD consumption
+MOV-00024,HOSP-002,MED-008,Amlodipine 5mg Tablet,CONSUMPTION,-46,2026-12-25,DAILY-002-2026-12-25,Store Pharmacist,Daily aggregate ward & OPD consumption
+MOV-00025,HOSP-002,MED-009,Salbutamol Inhaler 100mcg,CONSUMPTION,-8,2026-12-25,DAILY-002-2026-12-25,Store Pharmacist,Daily aggregate ward & OPD consumption
+MOV-00026,HOSP-002,MED-010,Oxytocin 10IU Injection,CONSUMPTION,-12,2026-12-25,DAILY-002-2026-12-25,Store Pharmacist,Daily aggregate ward & OPD consumption
+MOV-00027,HOSP-002,MED-011,Artemether-Lumefantrine 20/120mg,CONSUMPTION,-13,2026-12-25,DAILY-002-2026-12-25,Store Pharmacist,Daily aggregate ward & OPD consumption
+MOV-00028,HOSP-002,MED-012,Ceftriaxone 1g Injection,CONSUMPTION,-18,2026-12-25,DAILY-002-2026-12-25,Store Pharmacist,Daily aggregate ward & OPD consumption
+MOV-00029,HOSP-002,MED-013,Omeprazole 20mg Capsule,CONSUMPTION,-37,2026-12-25,DAILY-002-2026-12-25,Store Pharmacist,Daily aggregate ward & OPD consumption
+MOV-00030,HOSP-002,MED-014,Cetirizine 10mg Tablet,CONSUMPTION,-37,2026-12-25,DAILY-002-2026-12-25,Store Pharmacist,Daily aggregate ward & OPD consumption
+MOV-00031,HOSP-002,MED-015,Iron & Folic Acid Tablet,CONSUMPTION,-52,2026-12-25,DAILY-002-2026-12-25,Store Pharmacist,Daily aggregate ward & OPD consumption
+MOV-00032,HOSP-002,MED-016,Ringer Lactate 500mL,CONSUMPTION,-20,2026-12-25,DAILY-002-2026-12-25,Store Pharmacist,Daily aggregate ward & OPD consumption
+MOV-00033,HOSP-003,MED-001,Paracetamol 500mg Tablet,CONSUMPTION,-32,2026-12-25,DAILY-003-2026-12-25,Store Pharmacist,Daily aggregate ward & OPD consumption
+MOV-00034,HOSP-003,MED-002,Amoxicillin 500mg Capsule,CONSUMPTION,-20,2026-12-25,DAILY-003-2026-12-25,Store Pharmacist,Daily aggregate ward & OPD consumption
+MOV-00035,HOSP-003,MED-003,Normal Saline 0.9% 500mL,CONSUMPTION,-16,2026-12-25,DAILY-003-2026-12-25,Store Pharmacist,Daily aggregate ward & OPD consumption
+MOV-00036,HOSP-003,MED-004,Insulin Regular 40IU/mL Vial,CONSUMPTION,-6,2026-12-25,DAILY-003-2026-12-25,Store Pharmacist,Daily aggregate ward & OPD consumption
+MOV-00037,HOSP-003,MED-005,ORS Packets 20.5g,CONSUMPTION,-26,2026-12-25,DAILY-003-2026-12-25,Store Pharmacist,Daily aggregate ward & OPD consumption
+MOV-00038,HOSP-003,MED-006,Azithromycin 500mg Tablet,CONSUMPTION,-11,2026-12-25,DAILY-003-2026-12-25,Store Pharmacist,Daily aggregate ward & OPD consumption
+MOV-00039,HOSP-003,MED-007,Metformin 500mg Tablet,CONSUMPTION,-33,2026-12-25,DAILY-003-2026-12-25,Store Pharmacist,Daily aggregate ward & OPD consumption
+MOV-00040,HOSP-003,MED-008,Amlodipine 5mg Tablet,CONSUMPTION,-24,2026-12-25,DAILY-003-2026-12-25,Store Pharmacist,Daily aggregate ward & OPD consumption
+MOV-00041,HOSP-003,MED-009,Salbutamol Inhaler 100mcg,CONSUMPTION,-4,2026-12-25,DAILY-003-2026-12-25,Store Pharmacist,Daily aggregate ward & OPD consumption
+MOV-00042,HOSP-003,MED-010,Oxytocin 10IU Injection,CONSUMPTION,-6,2026-12-25,DAILY-003-2026-12-25,Store Pharmacist,Daily aggregate ward & OPD consumption
+MOV-00043,HOSP-003,MED-011,Artemether-Lumefantrine 20/120mg,CONSUMPTION,-7,2026-12-25,DAILY-003-2026-12-25,Store Pharmacist,Daily aggregate ward & OPD consumption
+MOV-00044,HOSP-003,MED-012,Ceftriaxone 1g Injection,CONSUMPTION,-10,2026-12-25,DAILY-003-2026-12-25,Store Pharmacist,Daily aggregate ward & OPD consumption
+MOV-00045,HOSP-003,MED-013,Omeprazole 20mg Capsule,CONSUMPTION,-20,2026-12-25,DAILY-003-2026-12-25,Store Pharmacist,Daily aggregate ward & OPD consumption
+MOV-00046,HOSP-003,MED-014,Cetirizine 10mg Tablet,CONSUMPTION,-20,2026-12-25,DAILY-003-2026-12-25,Store Pharmacist,Daily aggregate ward & OPD consumption
+MOV-00047,HOSP-003,MED-015,Iron & Folic Acid Tablet,CONSUMPTION,-30,2026-12-25,DAILY-003-2026-12-25,Store Pharmacist,Daily aggregate ward & OPD consumption
+MOV-00048,HOSP-003,MED-016,Ringer Lactate 500mL,CONSUMPTION,-11,2026-12-25,DAILY-003-2026-12-25,Store Pharmacist,Daily aggregate ward & OPD consumption
+MOV-00049,HOSP-004,MED-001,Paracetamol 500mg Tablet,CONSUMPTION,-20,2026-12-25,DAILY-004-2026-12-25,Store Pharmacist,Daily aggregate ward & OPD consumption
+MOV-00050,HOSP-004,MED-002,Amoxicillin 500mg Capsule,CONSUMPTION,-12,2026-12-25,DAILY-004-2026-12-25,Store Pharmacist,Daily aggregate ward & OPD consumption
+MOV-00051,HOSP-004,MED-003,Normal Saline 0.9% 500mL,CONSUMPTION,-9,2026-12-25,DAILY-004-2026-12-25,Store Pharmacist,Daily aggregate ward & OPD consumption
+MOV-00052,HOSP-004,MED-004,Insulin Regular 40IU/mL Vial,CONSUMPTION,-3,2026-12-25,DAILY-004-2026-12-25,Store Pharmacist,Daily aggregate ward & OPD consumption
+MOV-00053,HOSP-004,MED-005,ORS Packets 20.5g,CONSUMPTION,-15,2026-12-25,DAILY-004-2026-12-25,Store Pharmacist,Daily aggregate ward & OPD consumption
+MOV-00054,HOSP-004,MED-006,Azithromycin 500mg Tablet,CONSUMPTION,-6,2026-12-25,DAILY-004-2026-12-25,Store Pharmacist,Daily aggregate ward & OPD consumption
+MOV-00055,HOSP-004,MED-007,Metformin 500mg Tablet,CONSUMPTION,-19,2026-12-25,DAILY-004-2026-12-25,Store Pharmacist,Daily aggregate ward & OPD consumption
+MOV-00056,HOSP-004,MED-008,Amlodipine 5mg Tablet,CONSUMPTION,-14,2026-12-25,DAILY-004-2026-12-25,Store Pharmacist,Daily aggregate ward & OPD consumption
+MOV-00057,HOSP-004,MED-009,Salbutamol Inhaler 100mcg,CONSUMPTION,-3,2026-12-25,DAILY-004-2026-12-25,Store Pharmacist,Daily aggregate ward & OPD consumption
+MOV-00058,HOSP-004,MED-010,Oxytocin 10IU Injection,CONSUMPTION,-4,2026-12-25,DAILY-004-2026-12-25,Store Pharmacist,Daily aggregate ward & OPD consumption
+MOV-00059,HOSP-004,MED-011,Artemether-Lumefantrine 20/120mg,CONSUMPTION,-4,2026-12-25,DAILY-004-2026-12-25,Store Pharmacist,Daily aggregate ward & OPD consumption
+MOV-00060,HOSP-004,MED-012,Ceftriaxone 1g Injection,CONSUMPTION,-6,2026-12-25,DAILY-004-2026-12-25,Store Pharmacist,Daily aggregate ward & OPD consumption
+MOV-00061,HOSP-004,MED-013,Omeprazole 20mg Capsule,CONSUMPTION,-12,2026-12-25,DAILY-004-2026-12-25,Store Pharmacist,Daily aggregate ward & OPD consumption
+MOV-00062,HOSP-004,MED-014,Cetirizine 10mg Tablet,CONSUMPTION,-12,2026-12-25,DAILY-004-2026-12-25,Store Pharmacist,Daily aggregate ward & OPD consumption
+MOV-00063,HOSP-004,MED-015,Iron & Folic Acid Tablet,CONSUMPTION,-16,2026-12-25,DAILY-004-2026-12-25,Store Pharmacist,Daily aggregate ward & OPD consumption
+MOV-00064,HOSP-004,MED-016,Ringer Lactate 500mL,CONSUMPTION,-6,2026-12-25,DAILY-004-2026-12-25,Store Pharmacist,Daily aggregate ward & OPD consumption

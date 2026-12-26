@@ -1,0 +1,5 @@
+hospitalId,districtId,name,shortName,type,beds,dailyOpdAvg,location,contactPhone,status
+HOSP-001,DIST-01,District General Hospital Central,DGH Central,Tertiary Referral Hospital,450,920,Central Zone,080-2201-4100,Active
+HOSP-002,DIST-01,City Civil Hospital North,CCH North,Secondary District Hospital,280,610,North Zone,080-2304-5200,Active
+HOSP-003,DIST-01,Taluk Government Hospital East,TGH East,Taluk Referral Hospital,120,310,East Zone,080-2512-6300,Active
+HOSP-004,DIST-01,Community Health Centre South,CHC South,Community Health Centre,60,180,South Zone,080-2645-7400,Active

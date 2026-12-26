@@ -1,8 +1,8 @@
 {
-  "name": "pharmaflow-workspace",
+  "name": "mediforecast-ai-workspace",
   "private": true,
   "version": "1.0.0",
-  "description": "PharmaFlow: Pharmacy Medication Dispensing Audit, Expiry Tracking & Real SMS Management Portal",
+  "description": "MediForecast AI: AI-Based Medicine Stock-Out Prediction System for Government Hospitals",
   "workspaces": [
     "frontend",
     "backend"
@@ -16,7 +16,8 @@
     "test": "npm test --workspace=backend",
     "test:backend": "npm test --workspace=backend",
     "typecheck": "npm run typecheck --workspace=frontend",
-    "install:all": "npm install"
+    "seed:data": "python scripts/generate_hospital_dataset.py",
+    "train:ml": "ml_service/.venv/Scripts/python.exe ml_service/train_and_evaluate.py"
   },
   "dependencies": {
     "@google/genai": "^2.22.0",

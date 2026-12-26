@@ -1,0 +1,381 @@
+{
+  "modelName": "Random Forest Regressor (Scikit-learn)",
+  "baselineName": "7-Day Moving Average Baseline",
+  "validationMethod": "Chronological Time-Based Split (80% Train / 20% Holdout Test)",
+  "splitDate": "2026-12-04",
+  "trainSamples": 5376,
+  "testSamples": 1408,
+  "trainDateRange": [
+    "2026-09-11",
+    "2026-12-03"
+  ],
+  "testDateRange": [
+    "2026-12-04",
+    "2026-12-25"
+  ],
+  "isSyntheticDemoData": true,
+  "disclaimer": "Metrics are evaluated on synthetic demonstration data using a time-aware holdout split. Real hospital performance requires retraining on validated hospital EHR/store records.",
+  "trainedAt": "2026-12-26T06:30:14.986266+00:00",
+  "models": {
+    "randomForest": {
+      "mae": 1.99,
+      "rmse": 3.08,
+      "wape": 7.33,
+      "residualStd": 3.07
+    },
+    "movingAverage": {
+      "mae": 2.99,
+      "rmse": 5.01,
+      "wape": 11.02
+    }
+  },
+  "improvementOverBaseline": {
+    "maeDelta": 1.0,
+    "rmseDelta": 1.93,
+    "wapeDeltaPctPoints": 3.69
+  },
+  "featureImportances": [
+    {
+      "feature": "lag_7",
+      "importance": 0.9043
+    },
+    {
+      "feature": "lag_14",
+      "importance": 0.0795
+    },
+    {
+      "feature": "roll_mean_7",
+      "importance": 0.0043
+    },
+    {
+      "feature": "roll_mean_14",
+      "importance": 0.0039
+    },
+    {
+      "feature": "lag_1",
+      "importance": 0.0019
+    },
+    {
+      "feature": "patientVolumeAggregate",
+      "importance": 0.0017
+    },
+    {
+      "feature": "roll_std_7",
+      "importance": 0.0013
+    },
+    {
+      "feature": "dow",
+      "importance": 0.0013
+    },
+    {
+      "feature": "outbreakIndex",
+      "importance": 0.0007
+    },
+    {
+      "feature": "med_code",
+      "importance": 0.0004
+    },
+    {
+      "feature": "is_weekend",
+      "importance": 0.0003
+    },
+    {
+      "feature": "month",
+      "importance": 0.0003
+    },
+    {
+      "feature": "hosp_code",
+      "importance": 0.0
+    }
+  ],
+  "medicineAccuracy": [
+    {
+      "medicineId": "MED-001",
+      "medicineName": "Paracetamol 500mg Tablet",
+      "category": "Analgesics & Antipyretics",
+      "samples": 88,
+      "rfMae": 2.71,
+      "rfWape": 5.21,
+      "maMae": 4.91,
+      "maWape": 9.44
+    },
+    {
+      "medicineId": "MED-008",
+      "medicineName": "Amlodipine 5mg Tablet",
+      "category": "Cardiovascular",
+      "samples": 88,
+      "rfMae": 2.32,
+      "rfWape": 5.97,
+      "maMae": 3.81,
+      "maWape": 9.8
+    },
+    {
+      "medicineId": "MED-015",
+      "medicineName": "Iron & Folic Acid Tablet",
+      "category": "Maternal & Pediatric",
+      "samples": 88,
+      "rfMae": 2.95,
+      "rfWape": 6.42,
+      "maMae": 4.71,
+      "maWape": 10.24
+    },
+    {
+      "medicineId": "MED-016",
+      "medicineName": "Ringer Lactate 500mL",
+      "category": "IV Fluids & Emergency",
+      "samples": 88,
+      "rfMae": 1.14,
+      "rfWape": 6.51,
+      "maMae": 1.88,
+      "maWape": 10.73
+    },
+    {
+      "medicineId": "MED-013",
+      "medicineName": "Omeprazole 20mg Capsule",
+      "category": "Rehydration & GI",
+      "samples": 88,
+      "rfMae": 2.1,
+      "rfWape": 6.67,
+      "maMae": 3.5,
+      "maWape": 11.12
+    },
+    {
+      "medicineId": "MED-012",
+      "medicineName": "Ceftriaxone 1g Injection",
+      "category": "Antibiotics",
+      "samples": 88,
+      "rfMae": 1.07,
+      "rfWape": 6.98,
+      "maMae": 1.63,
+      "maWape": 10.66
+    },
+    {
+      "medicineId": "MED-011",
+      "medicineName": "Artemether-Lumefantrine 20/120mg",
+      "category": "Outbreak & Vector-Borne",
+      "samples": 88,
+      "rfMae": 0.85,
+      "rfWape": 7.51,
+      "maMae": 1.23,
+      "maWape": 10.94
+    },
+    {
+      "medicineId": "MED-007",
+      "medicineName": "Metformin 500mg Tablet",
+      "category": "Antidiabetics",
+      "samples": 88,
+      "rfMae": 3.91,
+      "rfWape": 7.65,
+      "maMae": 5.79,
+      "maWape": 11.31
+    },
+    {
+      "medicineId": "MED-004",
+      "medicineName": "Insulin Regular 40IU/mL Vial",
+      "category": "Antidiabetics",
+      "samples": 88,
+      "rfMae": 0.67,
+      "rfWape": 7.77,
+      "maMae": 0.99,
+      "maWape": 11.47
+    },
+    {
+      "medicineId": "MED-002",
+      "medicineName": "Amoxicillin 500mg Capsule",
+      "category": "Antibiotics",
+      "samples": 88,
+      "rfMae": 2.53,
+      "rfWape": 8.07,
+      "maMae": 3.91,
+      "maWape": 12.52
+    },
+    {
+      "medicineId": "MED-010",
+      "medicineName": "Oxytocin 10IU Injection",
+      "category": "Maternal & Pediatric",
+      "samples": 88,
+      "rfMae": 0.82,
+      "rfWape": 8.3,
+      "maMae": 1.12,
+      "maWape": 11.42
+    },
+    {
+      "medicineId": "MED-003",
+      "medicineName": "Normal Saline 0.9% 500mL",
+      "category": "IV Fluids & Emergency",
+      "samples": 88,
+      "rfMae": 2.1,
+      "rfWape": 8.56,
+      "maMae": 2.53,
+      "maWape": 10.33
+    },
+    {
+      "medicineId": "MED-005",
+      "medicineName": "ORS Packets 20.5g",
+      "category": "Rehydration & GI",
+      "samples": 88,
+      "rfMae": 3.59,
+      "rfWape": 8.8,
+      "maMae": 4.6,
+      "maWape": 11.25
+    },
+    {
+      "medicineId": "MED-006",
+      "medicineName": "Azithromycin 500mg Tablet",
+      "category": "Antibiotics",
+      "samples": 88,
+      "rfMae": 1.54,
+      "rfWape": 8.95,
+      "maMae": 2.18,
+      "maWape": 12.65
+    },
+    {
+      "medicineId": "MED-014",
+      "medicineName": "Cetirizine 10mg Tablet",
+      "category": "Respiratory",
+      "samples": 88,
+      "rfMae": 2.79,
+      "rfWape": 9.04,
+      "maMae": 4.12,
+      "maWape": 13.36
+    },
+    {
+      "medicineId": "MED-009",
+      "medicineName": "Salbutamol Inhaler 100mcg",
+      "category": "Respiratory",
+      "samples": 88,
+      "rfMae": 0.7,
+      "rfWape": 10.34,
+      "maMae": 0.85,
+      "maWape": 12.53
+    }
+  ],
+  "sampleHoldoutSeries": [
+    {
+      "date": "2026-12-05",
+      "actual": 94.0,
+      "rfPredicted": 90.4,
+      "maPredicted": 95.4
+    },
+    {
+      "date": "2026-12-06",
+      "actual": 69.0,
+      "rfPredicted": 71.2,
+      "maPredicted": 96.1
+    },
+    {
+      "date": "2026-12-07",
+      "actual": 111.0,
+      "rfPredicted": 105.2,
+      "maPredicted": 95.7
+    },
+    {
+      "date": "2026-12-08",
+      "actual": 96.0,
+      "rfPredicted": 98.4,
+      "maPredicted": 95.3
+    },
+    {
+      "date": "2026-12-09",
+      "actual": 99.0,
+      "rfPredicted": 99.8,
+      "maPredicted": 95.4
+    },
+    {
+      "date": "2026-12-10",
+      "actual": 95.0,
+      "rfPredicted": 97.9,
+      "maPredicted": 95.1
+    },
+    {
+      "date": "2026-12-11",
+      "actual": 101.0,
+      "rfPredicted": 100.7,
+      "maPredicted": 94.3
+    },
+    {
+      "date": "2026-12-12",
+      "actual": 88.0,
+      "rfPredicted": 91.4,
+      "maPredicted": 95.0
+    },
+    {
+      "date": "2026-12-13",
+      "actual": 68.0,
+      "rfPredicted": 70.9,
+      "maPredicted": 94.1
+    },
+    {
+      "date": "2026-12-14",
+      "actual": 106.0,
+      "rfPredicted": 107.8,
+      "maPredicted": 94.0
+    },
+    {
+      "date": "2026-12-15",
+      "actual": 104.0,
+      "rfPredicted": 99.0,
+      "maPredicted": 93.3
+    },
+    {
+      "date": "2026-12-16",
+      "actual": 97.0,
+      "rfPredicted": 97.9,
+      "maPredicted": 94.4
+    },
+    {
+      "date": "2026-12-17",
+      "actual": 100.0,
+      "rfPredicted": 100.1,
+      "maPredicted": 94.1
+    },
+    {
+      "date": "2026-12-18",
+      "actual": 98.0,
+      "rfPredicted": 98.6,
+      "maPredicted": 94.9
+    },
+    {
+      "date": "2026-12-19",
+      "actual": 96.0,
+      "rfPredicted": 94.4,
+      "maPredicted": 94.4
+    },
+    {
+      "date": "2026-12-20",
+      "actual": 77.0,
+      "rfPredicted": 70.1,
+      "maPredicted": 95.6
+    },
+    {
+      "date": "2026-12-21",
+      "actual": 108.0,
+      "rfPredicted": 106.8,
+      "maPredicted": 96.9
+    },
+    {
+      "date": "2026-12-22",
+      "actual": 104.0,
+      "rfPredicted": 97.7,
+      "maPredicted": 97.1
+    },
+    {
+      "date": "2026-12-23",
+      "actual": 105.0,
+      "rfPredicted": 97.5,
+      "maPredicted": 97.1
+    },
+    {
+      "date": "2026-12-24",
+      "actual": 98.0,
+      "rfPredicted": 97.5,
+      "maPredicted": 98.3
+    },
+    {
+      "date": "2026-12-25",
+      "actual": 102.0,
+      "rfPredicted": 97.4,
+      "maPredicted": 98.0
+    }
+  ]
+}

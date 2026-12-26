@@ -1,169 +1,67 @@
 import React, { createContext, useContext, useEffect, useState } from 'react';
-import { Sun, Moon, Laptop } from 'lucide-react';
+import { Sun, Moon } from 'lucide-react';
 
-export type ThemeMode = 'light' | 'dark' | 'system';
+export type ThemeMode = 'light' | 'dark';
 
 interface ThemeContextType {
   theme: ThemeMode;
-  resolvedTheme: 'light' | 'dark';
-  setTheme: (theme: ThemeMode) => void;
+  resolvedTheme: ThemeMode;
   toggleTheme: () => void;
 }
 
 const ThemeContext = createContext<ThemeContextType>({
   theme: 'light',
   resolvedTheme: 'light',
-  setTheme: () => {},
   toggleTheme: () => {},
 });
 
 export const useTheme = () => useContext(ThemeContext);
 
+const STORAGE_KEY = 'mediforecast_theme';
+
 export const ThemeProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
-  const [theme, setThemeState] = useState<ThemeMode>(() => {
+  const [theme, setTheme] = useState<ThemeMode>(() => {
     try {
-      const saved = localStorage.getItem('pharmaflow_theme');
-      if (saved === 'dark' || saved === 'light' || saved === 'system') return saved;
+      return localStorage.getItem(STORAGE_KEY) === 'dark' ? 'dark' : 'light';
     } catch {
-      // fallback
+      return 'light';
     }
-    return 'light';
   });
 
-  const [resolvedTheme, setResolvedTheme] = useState<'light' | 'dark'>('light');
-
   useEffect(() => {
-    const applyTheme = () => {
-      let isDark = false;
-      if (theme === 'dark') {
-        isDark = true;
-      } else if (theme === 'system') {
-        isDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-      } else {
-        isDark = false;
-      }
-
-      const root = document.documentElement;
-      if (isDark) {
-        root.setAttribute('data-theme', 'dark');
-        root.classList.add('dark');
-        setResolvedTheme('dark');
-      } else {
-        root.setAttribute('data-theme', 'light');
-        root.classList.remove('dark');
-        setResolvedTheme('light');
-      }
-
-      try {
-        localStorage.setItem('pharmaflow_theme', theme);
-      } catch {
-        // storage disabled
-      }
-    };
-
-    applyTheme();
-
-    if (theme === 'system') {
-      const mediaQuery = window.matchMedia('(prefers-color-scheme: dark)');
-      const listener = () => applyTheme();
-      mediaQuery.addEventListener('change', listener);
-      return () => mediaQuery.removeEventListener('change', listener);
+    const root = document.documentElement;
+    if (theme === 'dark') {
+      root.classList.add('dark');
+      root.setAttribute('data-theme', 'dark');
+    } else {
+      root.classList.remove('dark');
+      root.setAttribute('data-theme', 'light');
+    }
+    try {
+      localStorage.setItem(STORAGE_KEY, theme);
+    } catch {
+      // ignore
     }
   }, [theme]);
 
-  const setTheme = (newTheme: ThemeMode) => {
-    setThemeState(newTheme);
-  };
-
-  const toggleTheme = () => {
-    setThemeState(prev => (prev === 'dark' ? 'light' : 'dark'));
-  };
+  const toggleTheme = () => setTheme((prev) => (prev === 'dark' ? 'light' : 'dark'));
 
   return (
-    <ThemeContext.Provider value={{ theme, resolvedTheme, setTheme, toggleTheme }}>
+    <ThemeContext.Provider value={{ theme, resolvedTheme: theme, toggleTheme }}>
       {children}
     </ThemeContext.Provider>
   );
 };
 
-export const ThemeToggle: React.FC<{ size?: 'sm' | 'md' }> = ({ size = 'md' }) => {
-  const { theme, resolvedTheme, setTheme } = useTheme();
-
+export const ThemeToggle: React.FC = () => {
+  const { theme, toggleTheme } = useTheme();
   return (
-    <div
-      style={{
-        display: 'inline-flex',
-        alignItems: 'center',
-        padding: 3,
-        borderRadius: 99,
-        background: 'var(--bg-input)',
-        border: '1px solid var(--border)',
-        gap: 2,
-      }}
-      title={`Current Theme: ${theme.toUpperCase()}`}
+    <button
+      onClick={toggleTheme}
+      title={theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'}
+      className="inline-flex items-center justify-center w-9 h-9 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-700 transition-colors"
     >
-      <button
-        onClick={() => setTheme('light')}
-        style={{
-          width: size === 'sm' ? 24 : 28,
-          height: size === 'sm' ? 24 : 28,
-          borderRadius: '50%',
-          border: 'none',
-          background: theme === 'light' ? 'var(--surface-raised)' : 'transparent',
-          color: theme === 'light' ? 'var(--primary)' : 'var(--text-3)',
-          boxShadow: theme === 'light' ? 'var(--shadow-xs)' : 'none',
-          display: 'flex',
-          alignItems: 'center',
-          justifyContent: 'center',
-          cursor: 'pointer',
-          transition: 'all 0.15s ease',
-        }}
-        title="Light Mode"
-      >
-        <Sun size={size === 'sm' ? 13 : 15} />
-      </button>
-
-      <button
-        onClick={() => setTheme('dark')}
-        style={{
-          width: size === 'sm' ? 24 : 28,
-          height: size === 'sm' ? 24 : 28,
-          borderRadius: '50%',
-          border: 'none',
-          background: theme === 'dark' ? 'var(--primary)' : 'transparent',
-          color: theme === 'dark' ? '#FFFFFF' : 'var(--text-3)',
-          boxShadow: theme === 'dark' ? 'var(--shadow-xs)' : 'none',
-          display: 'flex',
-          alignItems: 'center',
-          justifyContent: 'center',
-          cursor: 'pointer',
-          transition: 'all 0.15s ease',
-        }}
-        title="Dark Mode"
-      >
-        <Moon size={size === 'sm' ? 13 : 15} />
-      </button>
-
-      <button
-        onClick={() => setTheme('system')}
-        style={{
-          width: size === 'sm' ? 24 : 28,
-          height: size === 'sm' ? 24 : 28,
-          borderRadius: '50%',
-          border: 'none',
-          background: theme === 'system' ? 'var(--surface-raised)' : 'transparent',
-          color: theme === 'system' ? 'var(--primary)' : 'var(--text-3)',
-          boxShadow: theme === 'system' ? 'var(--shadow-xs)' : 'none',
-          display: 'flex',
-          alignItems: 'center',
-          justifyContent: 'center',
-          cursor: 'pointer',
-          transition: 'all 0.15s ease',
-        }}
-        title="System Auto Mode"
-      >
-        <Laptop size={size === 'sm' ? 13 : 15} />
-      </button>
-    </div>
+      {theme === 'dark' ? <Sun size={16} /> : <Moon size={16} />}
+    </button>
   );
 };

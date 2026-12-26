@@ -1,0 +1,3 @@
+transferId,medicineId,medicineName,sourceHospitalId,sourceHospitalName,targetHospitalId,targetHospitalName,quantity,status,reason,requestedBy,requestedDate,approvedBy,approvedDate,completedDate
+TRF-2026-001,MED-001,Paracetamol 500mg Tablet,HOSP-002,City Civil Hospital North,HOSP-001,District General Hospital Central,900,Pending Approval,Predicted stock-out in ~5 days at DGH Central while delivery PR-2026-001 is 12 days away; CCH North holds surplus.,MediForecast AI Recommendation,2026-12-26,,,
+TRF-2026-002,MED-005,ORS Packets 20.5g,HOSP-002,City Civil Hospital North,HOSP-003,Taluk Government Hospital East,400,Approved,Seasonal ORS shortfall at Taluk Hospital East.,Dr. Kavitha Nair,2026-12-24,Dr. Kavitha Nair,2026-12-25,
